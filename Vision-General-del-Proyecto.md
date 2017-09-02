@@ -7,9 +7,9 @@ Crear actividades didácticas que puedan realizarse con un hardware dado a trav�
 
 ## Caso de uso
 ### Actividad realizada por un alumno
-1. Conectá el dispositivo "arduinito" a la computadora
-2. Entrá al sitio web
-3. Elegí una actividad para realizar
+1. Conectar el dispositivo "arduinito" a la computadora
+2. Entrar al sitio web
+3. Elegir una actividad para realizar
 4. Realizar la actividad
 5. Comprobar por medio de un video si el funcionamiento es correcto
 
