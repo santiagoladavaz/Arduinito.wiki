@@ -1,5 +1,5 @@
 # ARDUINITO
-## Motivacion
+## Motivación
 Poder acercar a niños de entre 6 a 12, a experimentar algunos principios basicos de programación y ver el resultado de ésto por medio de un dispositivo físico.
 
 ## Objetivo
