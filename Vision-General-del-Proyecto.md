@@ -1,6 +1,6 @@
 # ARDUINITO
 ## Motivación
-Poder acercar a niños de entre 6 a 12, a experimentar algunos principios basicos de programación y ver el resultado de ésto por medio de un dispositivo físico.
+Poder acercar a niños de entre 6 a 12, a experimentar algunos principios básicos de programación y ver el resultado de ésto por medio de un dispositivo físico.
 
 ## Objetivo
 Crear actividades didácticas que puedan realizarse con un hardware dado a través de una página web.
