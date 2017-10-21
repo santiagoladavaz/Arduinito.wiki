@@ -1,4 +1,4 @@
-# Casos de uso
+# Diagramas de flujo
 
 ## Primer y segundo ejercicio:
 
