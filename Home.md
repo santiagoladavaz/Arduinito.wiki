@@ -5,3 +5,5 @@
 [Visión General](https://github.com/santiagoladavaz/Arduinito/wiki/Vision-General-del-Proyecto "Visión General del Proyecto")
 
 [Stack Tecnólogico](https://github.com/santiagoladavaz/Arduinito/wiki/Stack-Tecnologico-y-decisiones-de-arquitectura "Stack Tecnológico")
+
+[Casos de uso](https://github.com/santiagoladavaz/Arduinito/wiki/Casos-de-uso "Casos de uso")
