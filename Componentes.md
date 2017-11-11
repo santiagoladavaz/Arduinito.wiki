@@ -1,1 +1,1 @@
-![Componentes](https://imgur.com/a/UTEiq)
+![](https://preview.ibb.co/hvgmcb/Captura_de_pantalla_de_2017_11_11_00_37_07.png)
